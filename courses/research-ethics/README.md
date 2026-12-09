@@ -21,3 +21,13 @@ A six-hour, French-language seminar on research ethics, scientific integrity and
 | Venue | Cnam, Amphi Fourastié, Paris |
 | Schedule status | Confirmed; mandatory |
 | Assessment | Attendance (50%) and an ethics case study applied to the doctoral project (50%) |
+
+## Course materials
+
+Distributed to participants after the seminar. See [Usage and confidentiality](../../README.md#usage-and-confidentiality) before reusing them.
+
+| Material | Content |
+|---|---|
+| [Lecture slides](research-ethics-slides.pdf) | Ethics, morality and professional conduct; schools of thought; founding texts and principles; Jardé law and ethics bodies; participants' rights; scientific integrity, publication fraud and conflicts of interest (B. Arruabarrena, Cnam, DICEN) |
+| [Personal data: presentation, consent form and information notice](personal-data-consent-and-notice.docx) | The data protection officer's presentation on legal bases, the six GDPR principles and sensitive data, with templates for a consent form and an information notice |
+| [Scientific integrity awareness training](<[PhD Formation] Formation sensibilisation à l'intégrité scientifique.pdf>) | Scientific integrity awareness training material |
