@@ -30,4 +30,5 @@ Distributed to participants after the seminar. See [Usage and confidentiality](.
 |---|---|
 | [Lecture slides](research-ethics-slides.pdf) | Ethics, morality and professional conduct; schools of thought; founding texts and principles; Jardé law and ethics bodies; participants' rights; scientific integrity, publication fraud and conflicts of interest (B. Arruabarrena, Cnam, DICEN) |
 | [Personal data: presentation, consent form and information notice](personal-data-consent-and-notice.docx) | The data protection officer's presentation on legal bases, the six GDPR principles and sensitive data, with templates for a consent form and an information notice |
-| [Scientific integrity awareness training](<[PhD Formation] Formation sensibilisation à l'intégrité scientifique.pdf>) | Scientific integrity awareness training material |
+| [Information security slides](information-security-slides.pdf) | The CISO's good practice for researchers: threats, research data ownership and classification, authentication and password managers, phishing, encryption, backups and sharing |
+| [Scientific integrity awareness training](scientific-integrity-awareness.pdf) | Scientific integrity awareness training material |
