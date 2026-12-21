@@ -10,7 +10,7 @@ The [doctoral training schedule and hours tracker](https://docs.google.com/sprea
 |---|---|---:|---|---|
 | P3S3 — Privacy, Protocols & Proofs | 1–5 Jun 2026 | 25* | Completed | [Overview](courses/p3s3/README.md) |
 | Research ethics and scientific integrity | 25 Nov 2026 | 6 | Confirmed | [Overview](courses/research-ethics/README.md) |
-| Thesis in 180 Seconds coaching | 7 and 17 Dec 2026 | 6 | Confirmed | [Overview](courses/thesis-180s/README.md) |
+| Thesis in 180 Seconds coaching | 7 and 17 Dec 2026 | 6 | Attended | [Overview](courses/thesis-180s/README.md) |
 | Invention patents — INPI | 13–14 Jan 2027 | 4 | Confirmed | [Overview](courses/patents/README.md) |
 | J1A Cnam welcome seminar | 18 Jan 2027 | 4 | Confirmed | [Overview](courses/j1a-welcome/README.md) |
 | DeMythif.AI Winter School | 1–5 Mar 2027 | 24 | Applied | [Overview](courses/demythif-ai/README.md) |
