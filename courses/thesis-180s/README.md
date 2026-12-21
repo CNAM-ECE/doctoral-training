@@ -9,7 +9,18 @@ Two remote half-day webinars combine short theoretical inputs with small-group e
 1. **Webinar 1 — why share research, and for what effect.** The four stakes of science communication, why popularise one's thesis, the MT180 rules and jury criteria, building a talk from the audience rather than from what one knows, and defining a popularisation objective (what the audience can repeat and what it feels).
 2. **Webinar 2 — for whom, and how to adapt the message.** Knowing one's audiences, a personas-and-hooks workshop, levers for adapting a text and a rewriting workshop, comparing two past talks with the jury grid, and writing the 1 min 30 selection text.
 
-Participation leads to the MT180 candidate selection on 14 January 2027. The 12 selected candidates receive two days of in-person training and a remote coaching session before the Alliance Sorbonne Université final on 15 March 2027.
+Participation leads to the MT180 candidate selection. Next steps of the MT180 2027 competition:
+
+| Date (2027) | Step |
+|---|---|
+| 14 January, from 09:00 | Selection on Zoom: a 1 min 30 spoken text on the thesis topic and the motivation to take part; 12 candidates kept |
+| 12 February | 100-character hook sentence due; photo shoot beforehand |
+| 18–19 or 22–23 February | Two days of in-person training, groups of six |
+| 2 or 3 March | Remote coaching, groups of four |
+| 10 March | Slides due |
+| 15 March | Alliance Sorbonne Université final, Auditorium CICSU |
+| 27 April | Paris regional final with Université Paris Cité and PSL |
+| 10 June | National final, Poitiers |
 
 ## Schedule and participation
 

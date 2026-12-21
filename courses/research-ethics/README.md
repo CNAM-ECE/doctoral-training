@@ -19,7 +19,7 @@ A six-hour, French-language seminar on research ethics, scientific integrity and
 | Duration | 6 hours in the schedule |
 | Language | French |
 | Venue | Cnam, Amphi Fourastié, Paris |
-| Schedule status | Confirmed; mandatory |
+| Schedule status | Attended; mandatory |
 | Assessment | Attendance (50%) and an ethics case study applied to the doctoral project (50%) |
 
 ## Course materials
